@@ -1,20 +1,19 @@
 {
-  "payload": "eyJleHBpcmVzX3V0YyI6MTgxNDAwMTc0NSwibWFuZGF0b3J5Ijp0cnVlLCJtaW5fdmVyc2lvbiI6IjMuMC4wIiwibm90ZXMiOlsi5q2j5byP5Y+R5biDIFJldHJvS2l0IDMuMC4x77ya5Yi65a6i6auY6aKR5qih5byP5L+u5aSN5LqL5Lu25Yi65b+DMjU5MDMvMjU5MDUiLCLkuKrkurrpmLXkuqHkuI3lho3lhrvnu5Mv5riF56m656eS5Lyk77yM6Zif5Y+L57un57ut57Sv6K6h77yb6YeN6L295oiW5Zui54Gt5bCB5a2Y6K+75pWwIiwi5ZCM5ZCNR1VJROWunuS+i+malOemu+OAgeS4lueVjEJvc3PliLfmlrDkuI7mi4nohLHph43lvIDni6znq4votKbmnKwiLCLlhoXnva5OUEPmqKHmnb/lk4HotKjooajvvJvkv53nlZnlrp7ml7bnu5PnrpflkIzlj6PlvoTkuI7lkK/liqjlvLrliLbmm7TmlrAiXSwicGFja2FnZSI6InBhY2thZ2VzL1JldHJvS2l0LTMuMC4xLnppcCIsInByb2R1Y3QiOiJyZXRyb2tpdC0yMDEzIiwicHVibGlzaGVkX3V0YyI6MTc5ODQ0OTc0NSwicmVsZWFzZV9pZCI6MTksInNoYTI1NiI6IjAzZjBhM2QzNTc4M2NjMzA3YTY2YWEzZGZjZTY3MGYwY2MyNWUxZWI4MDY5Y2E4Y2I1NmNjZjAzMmNmMjMwZTIiLCJzaXplIjoyMjkxNDE4LCJ2ZXJzaW9uIjoiMy4wLjEifQ==",
-  "signature": "XBsskvVosmC1OSZnBHudXa72E4BwwyTQ/o1afT+smuGETJCjBSnrkJFDLdvC2ozZ5oLgIlhc6YHrCvSA5xqdyqq6wwzweXMi3+8yHeqoswrXmgAFguMDpBnwTg4sJkntd2BsSzroBbWiqTuLOO6w4jnGxUfPnPk6rmJ2C6TG0PJF6BRbv/+PYAH3TIR9uHhoeoXiitUgeHOFtAh+ykYUFTaD3CownxLE7M6op4gYI2FvwLAee3/MSY0knp34zANML5I7U0kUbgwFAuYwrhUyZLHbVakV4pZ5wqhgayvDEphY06yvOQgRm69weDhL/fyb1BxIEwJeRyjkwyivJGnzmxbqCZIQEd2Pkd5Q1DU0bpwZ5Y02Y5XSlPoriScDJDligmGSKEejQ0vikm1lwK1ZlHHsy7o/bWJ5k6OpWPxOrrbsud2F7G3jLiamTovEh03mYTt7oNNMMjI8sYcGorJ40WvKEs9f2KiTvN+g5+mKf0zCBbs3uMXMkmGS4ex6obgJ",
-  "expires_utc": 1814001745,
+  "payload": "eyJleHBpcmVzX3V0YyI6MTgxNDAwMjc5MywibWFuZGF0b3J5Ijp0cnVlLCJtaW5fdmVyc2lvbiI6IjMuMC4wIiwibm90ZXMiOlsi57Sn5oCl5L+u5aSNMy4wLjHmnKzkurrnm7TmjqXmioDog73ooqvor6/mi5LmlLbvvJrlgZznlKjmnKrpqozor4FEZWZpbml0aW9uSWTmqKHmnb/nu5HlrpoiLCLlk4HotKjooajlj6rkv53nlZnpppbpooYv57K+6Iux5qih5p2/5LiO5peg5Yay56qB5ZCN56ew77yb6Leo5qGj5ZCM5ZCN5LiN56Gs5ouS5pS277yM562J5b6FR1VJROivgeaNriIsIuS/neeVmeWPrOWUpOeMq+W9kuWxnuOAgemYn+WPi+ihpeW9leOAgeWunuS+i+malOemu+OAgeS4quS6uumYteS6oeS4juWIuuWuouWIuuW/g+S/ruWkjSJdLCJwYWNrYWdlIjoicGFja2FnZXMvUmV0cm9LaXQtMy4wLjIuemlwIiwicHJvZHVjdCI6InJldHJva2l0LTIwMTMiLCJwdWJsaXNoZWRfdXRjIjoxNzk4NDUwNzkzLCJyZWxlYXNlX2lkIjoyMCwic2hhMjU2IjoiY2ZiN2JhYzNhMzQzOWEyMWY3ODJiMmRkZmZlZDdkZjI5NjgwNzVhOTk4OWNkZDIzOTIwNDlmMDE1ODgzN2UxMyIsInNpemUiOjIxOTk4NTMsInZlcnNpb24iOiIzLjAuMiJ9",
+  "signature": "Bzn5wCMLPfRkiWPaIDJGpWk0wWVmge9+dfSfGNeaYLakF6XviA+FFk7OsPwEEtO6dOxo8A3NmmGCu5lbwu6GbjidQUuUxCD24lJb1HpY/lS0tWl+XQPjXwZzOx89LIhX/q9zvMzsWDrlmfGy18JEb3iFUOfLYnKoiIVrfzLw5SRSecQ6VIMmEb35s1L6ceLZKq1iM6fQYBgRo+9qiMjIWQKcLxR49IbN92PgePlkyRt5ijMjcV6EgX0V4p9iEeYWMUOrMdx82+cQ3LpzDogRJ70L5GSzInxKQ26Qkv2CKBSWE1PG238aGZR+kEYuAEgKqxp3Ju11O1yky5HGM1Hz+IMHGBV2CzNJIRyFzprTu7OzRml43EOMUUwrvK+tjcZCXYGibxy9JKIZXjdkAnJPN6XCgQ4kBAw3tGK9wYzUI+C2kLg9e3KK9K04kKqPkAArB/S7vwO6NW9iLTJJbZ0VOPI6pHUNcc07LWMRniZKBuQfPrCkrKfBJhkL42YFIqNV",
+  "product": "retrokit-2013",
+  "version": "3.0.2",
+  "package": "packages/RetroKit-3.0.2-legacy.zip",
+  "sha256": "f50d78c0f738e33ba8f0aefbe0d3428e9c376fffad79deb9544f8b810240dd30",
+  "size": 2200144,
   "mandatory": true,
   "min_version": "3.0.0",
+  "release_id": 20,
+  "published_utc": 1798450793,
+  "expires_utc": 1814002793,
   "notes": [
-    "正式发布 RetroKit 3.0.1：刺客高频模式修复事件刺心25903/25905",
-    "个人阵亡不再冻结/清空秒伤，队友继续累计；重载或团灭封存读数",
-    "同名GUID实例隔离、世界Boss刷新与拉脱重开独立账本",
-    "内置NPC模板品质表；保留实时结算同口径与启动强制更新"
-  ],
-  "package": "packages/RetroKit-3.0.1-legacy.zip",
-  "product": "retrokit-2013",
-  "published_utc": 1798449745,
-  "release_id": 19,
-  "sha256": "cdd26d3636d844f8f79a436be95bfc5c0f0d2fe03784b17f8b3065bf98e01fe3",
-  "size": 2291709,
-  "version": "3.0.1"
+    "紧急修复3.0.1本人直接技能被误拒收：停用未验证DefinitionId模板绑定",
+    "品质表只保留首领/精英模板与无冲突名称；跨档同名不硬拒收，等待GUID证据",
+    "保留召唤猫归属、队友补录、实例隔离、个人阵亡与刺客刺心修复"
+  ]
 }
