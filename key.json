@@ -1,0 +1,8 @@
+{
+  "v": 2,
+  "alg": "PBKDF2-HMAC-SHA256",
+  "iterations": 600000,
+  "salt": "Xa9ZBBIDEZWvLeLGLlbWUQ==",
+  "hash": "qZ8m2WVdjhj2E5Y4R9OZB6FdJBtz9ILiAL6cC305lu4=",
+  "updated": 1798427172
+}
