@@ -1,14 +1,4 @@
 {
-  "product": "retrokit-2013",
-  "version": "3.0.0",
-  "package": "packages/RetroKit-3.0.0.zip",
-  "sha256": "8bf89aae59a515a7506c32524b3b5dd23abe34a8d7e35a63e9763d3d5320ec25",
-  "size": 2181869,
-  "mandatory": true,
-  "notes": [
-    "整合为 RetroKit 3.0 正式版",
-    "自动更新入口与启动前强制版本检查",
-    "启动免责声明页哈希秘钥门（任意位数字）",
-    "多层加壳与完整性校验"
-  ]
+  "payload": "eyJleHBpcmVzX3V0YyI6MTgxMzk4MTA5MywibWFuZGF0b3J5Ijp0cnVlLCJtaW5fdmVyc2lvbiI6IjMuMC4wIiwibm90ZXMiOlsi5q2j5byPMy4w77ya5a6Y5pa556uZ54K556Gs57yW56CBIiwi56a757q/UlNBLTMwNzLnrb7lkI3mm7TmlrDmuIXljZXkuI7np5jpkqXlk4jluIwiLCLpmLLlm57mu5rniYjmnKzluo/liJfjgIHnrqHnkIblkZjni6zljaDmm7TmlrDmmoLlrZjjgIHkuozmrKHmoKHpqowiLCLpmpDol4/ovpPlhaXjgIHku7vmhI/kvY3mlbDlrZfjgIEzMuS9jemaj+acuuenmOmSpSJdLCJwYWNrYWdlIjoicGFja2FnZXMvUmV0cm9LaXQtMy4wLjAuemlwIiwicHJvZHVjdCI6InJldHJva2l0LTIwMTMiLCJwdWJsaXNoZWRfdXRjIjoxNzk4NDI5MDkzLCJyZWxlYXNlX2lkIjoxLCJzaGEyNTYiOiIwMTJiYTQ2ZTBkZDEwMjljYWYwMThiMGUzYzNhMjhiMmJmOWJiYjNjMzgxZmUzMGM2ZmUxNjYxNDEyYzY3NWU4Iiwic2l6ZSI6MjE4MzMyMywidmVyc2lvbiI6IjMuMC4wIn0=",
+  "signature": "RGKMNi6aixIcBfTfBf0JsS0YDlVXWfh5YmyXTIngpRLGTktUmDtp329v9Jfcmke+KDyvZz/xY+oQpBdxrJFMijsWfB16AEAV/h8McrAhUSwUEUTA2lDXXgRpa7Popb7oUJ8qD+nu2qXiby6XRV7ZcbgUEuW+rXf7y2Kkl840xrY/5UskaIUqfXjDY6e5y3pSm+0ZwZ++VdbHCVEPDg4JKvo06kdcU54A9NzGlBHNlCZ5FdRedlItdomBJ4UW4fGyZvNKZAud7D6S3XhIqu2NgrQUD3SPZRwLEqPQQ2BELs7ooilpai2F6i3E2yP2Y3rbEg3S1b8ILexAdY28UuiyS2HwawSDSu7CrGMSITvZtgxyIbNeRhm2qwJP3yR1gfllgTBGTO93GPFVCB8c3+SHH/Fpy16EDGZn+M0+8uXrQ7RrbC/FEwRnWBWU1BO1IvBsSGI2rpVmqjoIMLjmoxtDI9tZg5GZCh4YdEEIKYOmtAjMv0R/QRd1DHKMypJxDZK+"
 }
