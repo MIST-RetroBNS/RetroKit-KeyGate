@@ -1,0 +1,14 @@
+{
+  "product": "retrokit-2013",
+  "version": "3.0.0",
+  "package": "packages/RetroKit-3.0.0.zip",
+  "sha256": "8bf89aae59a515a7506c32524b3b5dd23abe34a8d7e35a63e9763d3d5320ec25",
+  "size": 2181869,
+  "mandatory": true,
+  "notes": [
+    "整合为 RetroKit 3.0 正式版",
+    "自动更新入口与启动前强制版本检查",
+    "启动免责声明页哈希秘钥门（任意位数字）",
+    "多层加壳与完整性校验"
+  ]
+}
