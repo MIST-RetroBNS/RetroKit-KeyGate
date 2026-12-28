@@ -1,19 +1,19 @@
 {
-  "payload": "eyJleHBpcmVzX3V0YyI6MTgxNDAwMjc5MywibWFuZGF0b3J5Ijp0cnVlLCJtaW5fdmVyc2lvbiI6IjMuMC4wIiwibm90ZXMiOlsi57Sn5oCl5L+u5aSNMy4wLjHmnKzkurrnm7TmjqXmioDog73ooqvor6/mi5LmlLbvvJrlgZznlKjmnKrpqozor4FEZWZpbml0aW9uSWTmqKHmnb/nu5HlrpoiLCLlk4HotKjooajlj6rkv53nlZnpppbpooYv57K+6Iux5qih5p2/5LiO5peg5Yay56qB5ZCN56ew77yb6Leo5qGj5ZCM5ZCN5LiN56Gs5ouS5pS277yM562J5b6FR1VJROivgeaNriIsIuS/neeVmeWPrOWUpOeMq+W9kuWxnuOAgemYn+WPi+ihpeW9leOAgeWunuS+i+malOemu+OAgeS4quS6uumYteS6oeS4juWIuuWuouWIuuW/g+S/ruWkjSJdLCJwYWNrYWdlIjoicGFja2FnZXMvUmV0cm9LaXQtMy4wLjIuemlwIiwicHJvZHVjdCI6InJldHJva2l0LTIwMTMiLCJwdWJsaXNoZWRfdXRjIjoxNzk4NDUwNzkzLCJyZWxlYXNlX2lkIjoyMCwic2hhMjU2IjoiY2ZiN2JhYzNhMzQzOWEyMWY3ODJiMmRkZmZlZDdkZjI5NjgwNzVhOTk4OWNkZDIzOTIwNDlmMDE1ODgzN2UxMyIsInNpemUiOjIxOTk4NTMsInZlcnNpb24iOiIzLjAuMiJ9",
-  "signature": "Bzn5wCMLPfRkiWPaIDJGpWk0wWVmge9+dfSfGNeaYLakF6XviA+FFk7OsPwEEtO6dOxo8A3NmmGCu5lbwu6GbjidQUuUxCD24lJb1HpY/lS0tWl+XQPjXwZzOx89LIhX/q9zvMzsWDrlmfGy18JEb3iFUOfLYnKoiIVrfzLw5SRSecQ6VIMmEb35s1L6ceLZKq1iM6fQYBgRo+9qiMjIWQKcLxR49IbN92PgePlkyRt5ijMjcV6EgX0V4p9iEeYWMUOrMdx82+cQ3LpzDogRJ70L5GSzInxKQ26Qkv2CKBSWE1PG238aGZR+kEYuAEgKqxp3Ju11O1yky5HGM1Hz+IMHGBV2CzNJIRyFzprTu7OzRml43EOMUUwrvK+tjcZCXYGibxy9JKIZXjdkAnJPN6XCgQ4kBAw3tGK9wYzUI+C2kLg9e3KK9K04kKqPkAArB/S7vwO6NW9iLTJJbZ0VOPI6pHUNcc07LWMRniZKBuQfPrCkrKfBJhkL42YFIqNV",
+  "payload": "eyJleHBpcmVzX3V0YyI6MTgxNDAwOTc4MSwibWFuZGF0b3J5Ijp0cnVlLCJtaW5fdmVyc2lvbiI6IjMuMC4wIiwibm90ZXMiOlsi5Y+R5biDMy4wLjPvvJrmnKzkurrljp/nlJ/kvKTlrrPmjInlj5flh7vnm67moIdHVUlE57yT5a2Y5Zue5aGr55yf5a6eQm9zc++8jOS4jeWGjeS8quiusOacqOWBtiIsIuS/ruWkjeiBiuWkqemAgOWHuuaXoOmcgOmHjeaMieOAgemVv+aMieiiq+aOpy/lgJLlnLDkuI3mlq3ljaHliIAiLCLot6/pgJTkuK3mgKrniankuI3lho3ku4Xlh63mqKHmnb/lk4HotKjlu7rmoaPvvJvkv53nlZnlrp7kvovpmpTnprvjgIHkuKrkurrpmLXkuqHjgIHliLrlrqLliLrlv4Pkv67lpI0iXSwicGFja2FnZSI6InBhY2thZ2VzL1JldHJvS2l0LTMuMC4zLnppcCIsInByb2R1Y3QiOiJyZXRyb2tpdC0yMDEzIiwicHVibGlzaGVkX3V0YyI6MTc5ODQ1Nzc4MSwicmVsZWFzZV9pZCI6MjEsInNoYTI1NiI6IjY2M2MxMjAyNTY3ZjEzMTliNTkyZWVjNGM5YWNiNDdlOWM2MjBmNjZjZWM4MWRmMDMwMGYzYTExODI1ZDAxYjUiLCJzaXplIjoyMjAwMDA5LCJ2ZXJzaW9uIjoiMy4wLjMifQ==",
+  "signature": "OTdz2VfwH6UQOXsG+MM/FlCOz6i4i/96ipJRVCZ7EcR9TmZpNGsVPLDBdYjnvOxHiOSOR53rJWzM+ZCu/ve7L8ba3yF22WwVMEc7QmOqKHlj8IwxeKAI1wF4jZe97+060H08l1P0/ZMwqprgm+CwRXmLX4t6HV/NQh5uIdLqDqaemx5DQNg7G+U3Ow4TxaqleUGVBcXZmhPjXbcESY84u+v1InFY875XN00JBZm2Pw+0T2/sCRW1AnwYnH2x055kkCbXFZXPQRernO71HSbuZyelAg0gVJirOnS2Iw2OWAOL+4gtcvqi1lvqOpcNyS61z30PEb33CGI9Ar4QAmQKlfN+4eZtwWsZKA0P3FpA32xiaW3Ejn2feT/fbJVhsjZL+tVRuFOVoo8zjZnQdmPH/fRsZGhPGnNAtVFhqPPJ7xmwzsvMZCNDPjpnxc9/AByZnbvgIxN9dXK7WAeNSqLp3MaEBKx4xp9PIBMf5/QBS+jpYcxlimZdQNd+jqddaVGf",
   "product": "retrokit-2013",
-  "version": "3.0.2",
-  "package": "packages/RetroKit-3.0.2-legacy.zip",
-  "sha256": "f50d78c0f738e33ba8f0aefbe0d3428e9c376fffad79deb9544f8b810240dd30",
-  "size": 2200144,
+  "version": "3.0.3",
+  "package": "packages/RetroKit-3.0.3-legacy.zip",
+  "sha256": "356fe26474235651374dfdaa4e64d86f27d7475e808c0532a049a7ac5613900d",
+  "size": 2200300,
   "mandatory": true,
   "min_version": "3.0.0",
-  "release_id": 20,
-  "published_utc": 1798450793,
-  "expires_utc": 1814002793,
+  "release_id": 21,
+  "published_utc": 1798457781,
+  "expires_utc": 1814009781,
   "notes": [
-    "紧急修复3.0.1本人直接技能被误拒收：停用未验证DefinitionId模板绑定",
-    "品质表只保留首领/精英模板与无冲突名称；跨档同名不硬拒收，等待GUID证据",
-    "保留召唤猫归属、队友补录、实例隔离、个人阵亡与刺客刺心修复"
+    "发布3.0.3：本人原生伤害按受击目标GUID缓存回填真实Boss，不再伪记木偶",
+    "修复聊天退出无需重按、长按被控/倒地不断卡刀",
+    "路途中怪物不再仅凭模板品质建档；保留实例隔离、个人阵亡、刺客刺心修复"
   ]
 }
