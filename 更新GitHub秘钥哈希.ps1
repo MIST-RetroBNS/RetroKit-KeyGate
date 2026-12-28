@@ -1,4 +1,4 @@
-param([Parameter(Mandatory=$true)][ValidatePattern('^[0-9]{4}$')][string]$Key)
+﻿param([Parameter(Mandatory=$true)][ValidatePattern('^[0-9]{4}$')][string]$Key)
 $ErrorActionPreference='Stop'
 $root=Split-Path -Parent $MyInvocation.MyCommand.Path
 $salt=New-Object byte[] 16
