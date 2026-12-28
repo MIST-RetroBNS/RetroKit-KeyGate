@@ -1,8 +1,4 @@
 {
-  "v": 2,
-  "alg": "PBKDF2-HMAC-SHA256",
-  "iterations": 600000,
-  "salt": "Ds7/17eDQyo9YOfOe+4hXw==",
-  "hash": "ks2D+RgzGrjdMmJpoEX6wlr/I5pXdUCYxtBJqw0/JTg=",
-  "updated": 1798428042
+  "payload": "eyJhbGciOiJQQktERjItSE1BQy1TSEEyNTYiLCJnZW5lcmF0aW9uIjoxLCJoYXNoIjoiblZGbUFncVpVZjFYSWZDR2hrKzVzVmY2TGh0Y2R2T1A2SWJFWGs1aFZaVT0iLCJpdGVyYXRpb25zIjo2MDAwMDAsInNhbHQiOiIvQ1BOcGxQMkVvS3FvNGlxbGJ4S2lBPT0iLCJ1cGRhdGVkIjoxNzk4NDI5MDEwLCJ2IjoyfQ==",
+  "signature": "sCRHtocNnonz4AI5r/A9HuTBa9KjsGCUzI0LYQrN+HrX1i/3gksDz44e3yOeVH/ntbWAivlkhlGCDl1orE1UA4zwMbGL+sVo51hRBN1/bR0PqICwqQM3kQaVRCukvnhTWm2/lpzAvk2MP5F0LVIjdGpsad/zcsoAHxq4ulmIeQEwOoGjzebofncKLvZ5Yog7N83oEpVHHjFg8z5ACwFORLOaVUfpTK+G3wS4QR3NCWIfEIjlwk6gnrPUDrGDOtnpONvxA6mcW9lIE2ux2iIITdciaVoBryw46GedbxJf0Bw/y2dYm7k8GiNheNMGh33iEFar6qcnDEPY0XOaZCqG0bD1rosCKWI7fkiCalFOXCFgBgszcJzoJAco5l21si0bibCJqZ2Syv+7u13t3lCJfACodmAHS3M005/LABkUfq6N8m9MW+/O+RAdRnOwxT3A+lpmkXetEMRYRNkzcR5O2K5P0z2ZCdmjSte/cZNw/SDpbgpjtMX0zM34U3AfCMfs"
 }
