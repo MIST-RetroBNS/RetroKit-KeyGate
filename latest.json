@@ -1,4 +1,20 @@
 {
   "payload": "eyJleHBpcmVzX3V0YyI6MTgxNDAwMTc0NSwibWFuZGF0b3J5Ijp0cnVlLCJtaW5fdmVyc2lvbiI6IjMuMC4wIiwibm90ZXMiOlsi5q2j5byP5Y+R5biDIFJldHJvS2l0IDMuMC4x77ya5Yi65a6i6auY6aKR5qih5byP5L+u5aSN5LqL5Lu25Yi65b+DMjU5MDMvMjU5MDUiLCLkuKrkurrpmLXkuqHkuI3lho3lhrvnu5Mv5riF56m656eS5Lyk77yM6Zif5Y+L57un57ut57Sv6K6h77yb6YeN6L295oiW5Zui54Gt5bCB5a2Y6K+75pWwIiwi5ZCM5ZCNR1VJROWunuS+i+malOemu+OAgeS4lueVjEJvc3PliLfmlrDkuI7mi4nohLHph43lvIDni6znq4votKbmnKwiLCLlhoXnva5OUEPmqKHmnb/lk4HotKjooajvvJvkv53nlZnlrp7ml7bnu5PnrpflkIzlj6PlvoTkuI7lkK/liqjlvLrliLbmm7TmlrAiXSwicGFja2FnZSI6InBhY2thZ2VzL1JldHJvS2l0LTMuMC4xLnppcCIsInByb2R1Y3QiOiJyZXRyb2tpdC0yMDEzIiwicHVibGlzaGVkX3V0YyI6MTc5ODQ0OTc0NSwicmVsZWFzZV9pZCI6MTksInNoYTI1NiI6IjAzZjBhM2QzNTc4M2NjMzA3YTY2YWEzZGZjZTY3MGYwY2MyNWUxZWI4MDY5Y2E4Y2I1NmNjZjAzMmNmMjMwZTIiLCJzaXplIjoyMjkxNDE4LCJ2ZXJzaW9uIjoiMy4wLjEifQ==",
-  "signature": "XBsskvVosmC1OSZnBHudXa72E4BwwyTQ/o1afT+smuGETJCjBSnrkJFDLdvC2ozZ5oLgIlhc6YHrCvSA5xqdyqq6wwzweXMi3+8yHeqoswrXmgAFguMDpBnwTg4sJkntd2BsSzroBbWiqTuLOO6w4jnGxUfPnPk6rmJ2C6TG0PJF6BRbv/+PYAH3TIR9uHhoeoXiitUgeHOFtAh+ykYUFTaD3CownxLE7M6op4gYI2FvwLAee3/MSY0knp34zANML5I7U0kUbgwFAuYwrhUyZLHbVakV4pZ5wqhgayvDEphY06yvOQgRm69weDhL/fyb1BxIEwJeRyjkwyivJGnzmxbqCZIQEd2Pkd5Q1DU0bpwZ5Y02Y5XSlPoriScDJDligmGSKEejQ0vikm1lwK1ZlHHsy7o/bWJ5k6OpWPxOrrbsud2F7G3jLiamTovEh03mYTt7oNNMMjI8sYcGorJ40WvKEs9f2KiTvN+g5+mKf0zCBbs3uMXMkmGS4ex6obgJ"
+  "signature": "XBsskvVosmC1OSZnBHudXa72E4BwwyTQ/o1afT+smuGETJCjBSnrkJFDLdvC2ozZ5oLgIlhc6YHrCvSA5xqdyqq6wwzweXMi3+8yHeqoswrXmgAFguMDpBnwTg4sJkntd2BsSzroBbWiqTuLOO6w4jnGxUfPnPk6rmJ2C6TG0PJF6BRbv/+PYAH3TIR9uHhoeoXiitUgeHOFtAh+ykYUFTaD3CownxLE7M6op4gYI2FvwLAee3/MSY0knp34zANML5I7U0kUbgwFAuYwrhUyZLHbVakV4pZ5wqhgayvDEphY06yvOQgRm69weDhL/fyb1BxIEwJeRyjkwyivJGnzmxbqCZIQEd2Pkd5Q1DU0bpwZ5Y02Y5XSlPoriScDJDligmGSKEejQ0vikm1lwK1ZlHHsy7o/bWJ5k6OpWPxOrrbsud2F7G3jLiamTovEh03mYTt7oNNMMjI8sYcGorJ40WvKEs9f2KiTvN+g5+mKf0zCBbs3uMXMkmGS4ex6obgJ",
+  "expires_utc": 1814001745,
+  "mandatory": true,
+  "min_version": "3.0.0",
+  "notes": [
+    "正式发布 RetroKit 3.0.1：刺客高频模式修复事件刺心25903/25905",
+    "个人阵亡不再冻结/清空秒伤，队友继续累计；重载或团灭封存读数",
+    "同名GUID实例隔离、世界Boss刷新与拉脱重开独立账本",
+    "内置NPC模板品质表；保留实时结算同口径与启动强制更新"
+  ],
+  "package": "packages/RetroKit-3.0.1-legacy.zip",
+  "product": "retrokit-2013",
+  "published_utc": 1798449745,
+  "release_id": 19,
+  "sha256": "cdd26d3636d844f8f79a436be95bfc5c0f0d2fe03784b17f8b3065bf98e01fe3",
+  "size": 2291709,
+  "version": "3.0.1"
 }
